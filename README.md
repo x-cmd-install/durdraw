@@ -37,22 +37,22 @@ Total: **15,517** lines of code across **98** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,883 · **Forks**: 59 · **Open issues**: 48 · **Contributors**: 13
+- **Stars**: 1,884 · **Forks**: 59 · **Open issues**: 48 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 77 · **Open PRs**: 1 · **Closed issues**: 43 · **Open issues**: 5 · **Commits**: 1156
+- **Releases**: 45 · **Merged PRs**: 78 · **Open PRs**: 0 · **Closed issues**: 43 · **Open issues**: 5 · **Commits**: 1156
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 5 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for durdraw lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:03Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:41:20Z._
